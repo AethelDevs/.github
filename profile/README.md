@@ -81,11 +81,11 @@
 </p>
 
 <a href="https://github.com/AtLeinnerr">
-  <img src="https://github.com/AtLeinnerr.png?size=120" width="100" alt="Perfil de AtLeinnerr" />
+  <img src="https://github.com/Leinnerr.png?size=120" width="100" alt="Perfil de AtLeinnerr" />
 </a>
 
 <p>
-  <strong><a href="https://github.com/AtLeinnerr">AtLeinnerr</a></strong>
+  <strong><a href="https://github.com/Leinnerr">Leinnerr</a></strong>
   <br />
   <sub>CO-Founder · Developer</sub>
 </p>

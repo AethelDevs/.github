@@ -2,7 +2,7 @@
 
   <img src="https://github.com/AethelDevs.png?size=200" width="140" alt="Aethel Devs avatar" />
 
-  <h1>Aethel Devs™</h1>
+  <h1>AethelDevs™</h1>
 
   <p><strong>DEVELOPMENT · SYSTEMS · AUTOMATION</strong></p>
 
@@ -12,10 +12,10 @@
   </p>
 
   <p>
-    <a href="https://github.com/Aethel-Devs?tab=repositories">
+    <a href="https://github.com/AethelDevs?tab=repositories">
       <img src="https://img.shields.io/badge/Repositorios-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" />
     </a>
-    <a href="https://github.com/Aethel-Devs">
+    <a href="https://github.com/AethelDevs">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
   </p>

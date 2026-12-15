@@ -12,7 +12,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/AethelDevs?tab=repositories">
+    <a href="https://github.com/orgs/AethelDevs/repositories">
       <img src="https://img.shields.io/badge/Repositorios-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" />
     </a>
     <a href="https://github.com/AethelDevs">

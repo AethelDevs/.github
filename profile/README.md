@@ -123,7 +123,7 @@
   las herramientas y proyectos disponibles.
 </p>
 
-<a href="https://github.com/Aethel-Devs?tab=repositories">
+<a href="https://github.com/orgs/AethelDevs/repositories">
   <img src="https://img.shields.io/badge/Explorar_proyectos-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Explorar proyectos" />
 </a>
 

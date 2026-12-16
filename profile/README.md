@@ -15,9 +15,6 @@
     <a href="https://github.com/orgs/AethelDevs/repositories">
       <img src="https://img.shields.io/badge/Repositorios-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" />
     </a>
-    <a href="https://github.com/AethelDevs">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
   </p>
 
 </div>

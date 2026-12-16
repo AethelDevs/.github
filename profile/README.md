@@ -167,7 +167,8 @@
   <h3>Aethel Devs™</h3>
 
   <p><i>Development · Systems · Automation</i></p>
-
-  <a href="https://github.com/Aethel-Devs">GitHub</a>
-
+  
+  <a href="https://discord.com/invite/pxKgkVa9Fx">
+     <img src="https://img.shields.io/badge/Discord-AethelDevs-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
 </div>

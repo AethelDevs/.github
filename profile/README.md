@@ -123,7 +123,15 @@
   las herramientas y proyectos disponibles.
 </p>
 
-<a href="https://github.com/orgs/AethelDevs/repositories">
+### 🤖 [AethelBot Lite](https://github.com/AethelDevs/AethelBot-Lite)
+
+**Un bot de Discord modular, ligero y extensible**
+
+`TypeScript` · `Node.js`
+
+[![Explorar AethelBot Lite](https://img.shields.io/badge/Explorar_AethelBot_Lite"-181717?style=for-the-badge&logo=github)](https://github.com/AethelDevs/AethelBot-Lite)
+
+<a href="https://github.com/Aethel-Devs?tab=repositories">
   <img src="https://img.shields.io/badge/Explorar_proyectos-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="Explorar proyectos" />
 </a>
 
